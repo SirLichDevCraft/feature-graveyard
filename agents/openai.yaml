@@ -1,0 +1,3 @@
+interface:
+  display_name: "Feature Graveyard"
+  short_description: "Find abandoned and disconnected features"
